@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ryumugabe Mugabo | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0>
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #1abc9c;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+        }
+
+        button {
+            background-color: #1abc9c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #16a085;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ryumugabe Mugabo</h1>
+
+    <p>Web Developer | SQL | CV Designer</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>About Me</h2>
+        <p>I am an IT student passionate about web development and database systems. I build simple websites, design CVs, and create SQL databases.</p>
+    </div>
+
+    <div class="card" id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>✔ HTML & Website Creation</li>
+            <li>✔ Oracle SQL & Database Design</li>
+            <li>✔ CV / Resume Design</li>
+            <li>✔ Problem Solving</li>
+        </ul>
+    </div>
+
+    <div class="card" id="projects">
+        <h2>My Projects</h2>
+        <p><b>1. CV Design:</b> Created professional CV templates.</p>
+        <p><b>2. Employee Database:</b> Designed tables using Oracle SQL.</p>
+        <p><b>3. Simple Website:</b> Built responsive HTML pages.</p>
+    </div>
+
+    <div class="card" id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: ryumugabemugabo@gmail.com</p>
+        <p>Phone:+250 790415153</p>
+
+        <button onclick="showMessage()">Hire Me</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Ryumugabe Mugabo</p>
+</footer>
+
+<script>
+    function showMessage() {
+        alert("Thank you for visiting! Contact me to work together.");
+    }
+</script>
+
+</body>
+</html>
